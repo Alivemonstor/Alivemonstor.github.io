@@ -32,12 +32,33 @@ body {
 }
 
 .btn-primary {
-    background-color: #6C63FF;
+    background-color: #574bd6;
     border: none;
 }
 
 .btn-primary:hover {
     background-color: #564fcf;
+}
+
+.store-panel {
+    padding: clamp(1.25rem, 4vw, 3rem);
+    background: linear-gradient(115deg, #1a1a1d 55%, #292445);
+    border: 1px solid #373441;
+    border-radius: 1rem;
+}
+
+.store-label {
+    color: #efb739;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.store-panel h2 + p {
+    max-width: 62ch;
+    color: #ccc;
+    line-height: 1.65;
 }
 
 .card {
@@ -49,8 +70,8 @@ body {
 
 .card-img-top {
     width: 100%;
-    aspect-ratio: 4/5;
-    object-fit: cover;
+    aspect-ratio: 16/9;
+    object-fit: contain;
     object-position: center;
 }
 
@@ -77,66 +98,27 @@ footer {
     color: #cf9300;
 }
 
-.modal-content {
-    background-color: #1a1a1d;
-    color: #fff;
-    border: none;
+html { scroll-padding-top: 4rem; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card:hover { transform: none; }
 }
-
-.modal-header {
-    border-bottom: 0.0625rem solid #333;
+#projectDialog {
+    background: #1a1a1d;
+    color: white;
+    width: min(92vw, 48rem);
+    max-height: 90dvh;
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 1px solid #444;
+    border-radius: 1rem;
+    overflow-wrap: anywhere;
 }
-
-.modal-footer {
-    border-top: 0.0625rem solid #333;
-}
-
-.btn-close {
-    filter: invert(1);
-}
-
-.modal-body h4 {
-    color: #fff;
-    margin-bottom: 0.5rem;
-}
-
-.modal-body h6 {
-    color: #cf9300;
-    margin-top: 1rem;
-    margin-bottom: 0.5rem;
-}
-
-.modal-body p {
-    color: #ccc;
-    line-height: 1.6;
-}
-
-.modal-body ul {
-    color: #ccc;
-}
-
-.modal-body ul li {
-    margin-bottom: 0.3rem;
-}
-
-.text-muted {
-    color: #888 !important;
-}
-
-#modalprojectlinks .btn {
-    height: 2.375rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.modal-footer .btn {
-    height: 2.375rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
+#projectDialog::backdrop { background: #000b; }
+#projectDialog img { width: 100%; max-height: 40vh; object-fit: contain; }
+.project-details h4 { color: #cf9300; font-size: 1.1rem; }
+.project-details > a { color: #bcb8ff; }
+#dialogBody .project-details > a { display: none; }
+.link { display: inline-block; padding: .5rem; }
 .timeline {
     position: relative;
     max-width: 50rem;
@@ -194,7 +176,7 @@ footer {
     box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.3);
 }
 
-.timeline-content h4 {
+.timeline-content h3 {
     margin-top: 0;
     color: #cf9300;
     font-size: 1.25rem;

@@ -87,6 +87,5 @@ function OpenTradingCard(data) {
 $(document).on('keydown', (event) => {
     if (event.key === "Escape") {
         InteractUI(false, {});
-        $.post("https://nerp_tradingcards/CloseCard");
     }
 });

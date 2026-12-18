@@ -5,19 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300&display=swap" rel="stylesheet">
+    <meta name="description" content="Explore Jayden Mobley's FiveM resources at MonstorScripts, interactive demos, Unreal Engine projects and C++ games.">
+    <link rel="canonical" href="https://alivemonstor.dev/">
+    <meta property="og:title" content="Jayden Mobley | Gameplay Developer">
+    <meta property="og:description" content="Explore my FiveM demos, Unreal Engine projects and C++ games.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alivemonstor.dev/">
+    <meta property="og:image" content="https://alivemonstor.dev/assets/images/portfolio.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
-    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script defer src="script.js"></script>
     <link rel="stylesheet" href="style.css">
-    <title>Alivemonstor.dev</title>
+    <title>Jayden Mobley | Gameplay Developer</title>
     <link rel="icon" href="https://avatars.githubusercontent.com/u/79489495?v=4">
 </head>
 
@@ -25,12 +26,13 @@
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
         <div class="container">
             <a class="navbar-brand fw-bold" href="#">Alivemonstor<span>.dev</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <button class="navbar-toggler" type="button" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation" hidden>
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navmenu">
+            <div class="navbar-collapse" id="navmenu">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a href="#hero" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#store" class="nav-link">Store</a></li>
                     <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
                     <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
                     <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
@@ -42,29 +44,259 @@
 
     <section id="hero">
         <div class="container" id="infosection">
-            <h1 id="typing"></h1>
-            <p>Gameplay Developer • University Student • FiveM Scripter</p>
+            <h1 id="typing">Hi, I'm Jayden</h1>
+            <p>Systems Simulation Engineer • Gameplay Developer • University Student • FiveM Scripter</p>
             <a href="#projects" class="btn btn-primary mt-3">View Projects</a>
             <a href="assets/cv/Resume (CV).pdf" class="btn btn-primary mt-3">View CV</a>
+        </div>
+    </section>
+
+    <section id="store" class="py-5" aria-labelledby="storeTitle">
+        <div class="container">
+            <div class="store-panel d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-4">
+                <div>
+                    <p class="store-label mb-2">FiveM resource store</p>
+                    <h2 id="storeTitle" class="fw-bold">MonstorScripts</h2>
+                    <p class="mb-0">I build and sell scripts for ESX and QBCore servers. My collection includes delivery jobs, collectible trading cards and a surveillance system with cameras and trackers.</p>
+                </div>
+                <div class="d-flex flex-wrap flex-lg-column gap-2 flex-shrink-0">
+                    <a class="btn btn-primary" href="https://monstorscripts.tebex.io/" target="_blank" rel="noopener">Visit store <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn-outline-light" href="https://docs.monstorscripts.com/" target="_blank" rel="noopener">Read the docs <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
         </div>
     </section>
 
     <section id="projects" class="py-5">
         <div class="container">
             <h2 class="text-center mb-4">Projects</h2>
-            <div class="projects-select dropup mb-4">
-                <button class="btn btn-primary dropdown-toggle" type="button" id="dropdownmenubutton"
-                    data-bs-toggle="dropdown" aria-expanded="false">
-                    Select Project Type
-                </button>
-                <ul class="dropdown-menu" aria-labelledby="dropdownmenubutton">
-                    <li><button class="dropdown-item" data-filter="all">All</button></li>
-                    <li><button class="dropdown-item" data-filter="fivem">FiveM</button></li>
-                    <li><button class="dropdown-item" data-filter="university">University</button></li>
-                    <li><button class="dropdown-item" data-filter="college">College</button></li>
-                </ul>
-            </div>
+            <select id="projectFilter" class="form-select w-auto" aria-label="Project type" hidden>
+                <option value="all">All projects</option>
+                <option value="fivem">FiveM</option>
+                <option value="university">University</option>
+            </select>
             <div class="row g-4 mt-4">
+            <article class="col-md-6 col-lg-4" data-category="fivem">
+                <div class="card h-100">
+                    <img src="assets/images/fivem.svg" loading="lazy" decoding="async" class="card-img-top p-4" alt="FiveM logo">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">FiveM Server Development</h3>
+                        <p class="flex-grow-1">I build custom jobs, gameplay systems and player interfaces for FiveM roleplay servers.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for FiveM Server Development</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/fivem.svg">Full-size image</a>
+                                <p>I work with server teams to design features that fit how their communities play. For a custom job, that can mean writing the Lua logic, building the menus players use and tuning performance once the feature goes live.</p>
+                                <h4>My work includes</h4>
+                                <ul>
+                                    <li>Custom job systems</li>
+                                    <li>Interactive UI elements</li>
+                                    <li>Optimized server performance</li>
+                                    <li>Bug fixes and quality of life improvements</li>
+                                    <li>Leading a team of developers</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>Lua, JavaScript, HTML, CSS, MySQL, ESX, QBCore and GitHub</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-6 col-lg-4" data-category="university">
+                <div class="card h-100">
+                    <img src="assets/images/barsimulator.webp" loading="lazy" decoding="async" class="card-img-top" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">Bar Simulator Gameplay Mechanics Demo</h3>
+                        <p class="flex-grow-1">A bar simulator demo showcasing gameplay mechanics.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for Bar Simulator Gameplay Mechanics Demo</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/barsimulator.png">Full-size image</a>
+                                <p>A bar simulator demo developed to showcase various gameplay mechanics learned during my studies.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Player interaction with bar elements</li>
+                                    <li>Basic inventory system</li>
+                                    <li>Simple AI customer behavior</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>Unreal Engine 5, C++, Blueprints</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <a class="btn btn-primary btn-sm" href="https://youtube.com/playlist?list=PL459_3aNMMNYOiBdXBgCXhJlKi4s1HTbQ&si=KcS-D0BitwTafCuZ" target="_blank" rel="noopener">Video Playlist</a>
+                                    <a class="btn btn-primary btn-sm" href="https://github.com/Alivemonstor/CPP_ForEngines_BarSim" target="_blank" rel="noopener">GitHub Repository</a>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-6 col-lg-4" data-category="university">
+                <div class="card h-100">
+                    <img src="assets/images/lua.webp" loading="lazy" decoding="async" class="card-img-top" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">Unreal Engine 5 Lua Wrapper</h3>
+                        <p class="flex-grow-1">A Script wrapper to integrate Lua scripting into Unreal Engine 5 projects.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for Unreal Engine 5 Lua Wrapper</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/lua.png">Full-size image</a>
+                                <p>A Plugin to integrate Lua scripting into Unreal Engine 5 projects, enabling more flexible and dynamic game development.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Seamless integration with Unreal Engine 5</li>
+                                    <li>Support for Lua scripting language</li>
+                                    <li>Easy to use API for game developers</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>Unreal Engine 5, C++, Lua</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <a class="btn btn-primary btn-sm" href="https://youtube.com/playlist?list=PL459_3aNMMNb0SNKg-AjYfA6d_Qd56DSy&si=OHfU8fH1dPFTP9gX" target="_blank" rel="noopener">Video Playlist</a>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-6 col-lg-4" data-category="fivem">
+                <div class="card h-100">
+                    <img src="assets/images/bossmenu.webp" loading="lazy" decoding="async" class="card-img-top" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">FiveM Shop and Boss Menu UI</h3>
+                        <p class="flex-grow-1">A user interface for in-game shop and managing boss actions.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for FiveM Shop and Boss Menu UI</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/bossmenu.png">Full-size image</a>
+                                <p>A modern, responsive UI for in-game shop and managing boss actions in FiveM, built to enhance the gameplay experience.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Responsive design</li>
+                                    <li>Easy to use interface</li>
+                                    <li>Integration with ESX</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>Lua, JavaScript, HTML/CSS, MySQL, ESX Framework</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <a class="btn btn-primary btn-sm" href="bossmenu/index.html" target="_blank" rel="noopener">Live Demo</a>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-6 col-lg-4" data-category="university">
+                <div class="card h-100">
+                    <img src="assets/images/portfolio.webp" loading="lazy" decoding="async" class="card-img-top" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">Portfolio Website</h3>
+                        <p class="flex-grow-1">Portfolio website showcasing my development skills.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for Portfolio Website</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/portfolio.png">Full-size image</a>
+                                <p>A modern, portfolio website built to showcase my development projects and skills.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Fully responsive design</li>
+                                    <li>Interactive project filtering</li>
+                                    <li>Smooth scrolling navigation</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>HTML/CSS, JavaScript, Bootstrap, jQuery</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <a class="btn btn-primary btn-sm" href="https://alivemonstor.dev" target="_blank" rel="noopener">Live Website</a>
+                                    <a class="btn btn-primary btn-sm" href="https://github.com/Alivemonstor/Alivemonstor.github.io" target="_blank" rel="noopener">GitHub Repository</a>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-6 col-lg-4" data-category="fivem">
+                <div class="card h-100">
+                    <img src="assets/images/al-trader.webp" loading="lazy" decoding="async" class="card-img-top" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">FiveM Cutscene Trader</h3>
+                        <p class="flex-grow-1">FiveM cinematic cutscene trader with group features.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for FiveM Cutscene Trader</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/al-trader.png">Full-size image</a>
+                                <p>An immersive trading system featuring cinematic cutscenes and group functionality for enhanced roleplay.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Cinematic camera work during trades</li>
+                                    <li>Group trading mechanics</li>
+                                    <li>Custom NPC interactions</li>
+                                    <li>Dynamic pricing system</li>
+                                    <li>Anti-exploit protection</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>Lua, JavaScript, HTML/CSS, ESX/QBCore Framework</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <a class="btn btn-primary btn-sm" href="https://github.com/Alivemonstor/al-trader" target="_blank" rel="noopener">QBCore Github Branch</a>
+                                    <a class="btn btn-primary btn-sm" href="https://github.com/Alivemonstor/al-trader/tree/ESX" target="_blank" rel="noopener">ESX Github Branch</a>
+                                    <a class="btn btn-primary btn-sm" href="https://www.youtube.com/watch?v=ugtSrhDbva4" target="_blank" rel="noopener">Video Demo</a>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-6 col-lg-4" data-category="university">
+                <div class="card h-100">
+                    <img src="assets/images/BlackJack.webp" loading="lazy" decoding="async" class="card-img-top" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">CPP Blackjack Game</h3>
+                        <p class="flex-grow-1">A simple blackjack game implemented in C++.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for CPP Blackjack Game</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/BlackJack.png">Full-size image</a>
+                                <p>A modern, console-based blackjack game built to improve my C++ programming skills was developed as a first year university project.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Console-based gameplay</li>
+                                    <li>Basic betting system</li>
+                                    <li>Simple AI dealer</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>C++</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <a class="btn btn-primary btn-sm" href="https://github.com/Alivemonstor/BlackJack-CPP" target="_blank" rel="noopener">GitHub Repository</a>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
+            <article class="col-md-6 col-lg-4" data-category="fivem">
+                <div class="card h-100">
+                    <img src="assets/images/tradingcard.webp" loading="lazy" decoding="async" class="card-img-top" alt="">
+                    <div class="card-body d-flex flex-column">
+                        <h3 class="h5">FiveM Trading Cards System</h3>
+                        <p class="flex-grow-1">A FiveM resource for creating and managing trading cards.</p>
+                        <details>
+                            <summary class="btn btn-primary w-100">View Details<span class="visually-hidden"> for FiveM Trading Cards System</span></summary>
+                            <div class="project-details">
+                                <a href="assets/images/tradingcard.png">Full-size image</a>
+                                <p>A comprehensive system for implementing trading cards within FiveM, allowing players to collect, trade, and showcase their cards.</p>
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li>Card collection and management</li>
+                                    <li>Trading system between players</li>
+                                    <li>Card showcasing in player profiles</li>
+                                </ul>
+                                <h4>Technologies Used:</h4>
+                                <p>Lua, JavaScript, HTML/CSS, MySQL</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <a class="btn btn-primary btn-sm" href="tradingcards/index.html" target="_blank" rel="noopener">Live Demo</a>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </article>
             </div>
         </div>
     </section>
@@ -73,7 +305,9 @@
         <div class="container">
             <h2>About Me</h2>
             <p class="mt-3">
-                I'm a university student specializing in game development.<br>
+                I work as a Systems Simulation Engineer at Rheinmetall BAE Systems Land (RBSL) on an internship in Telford, England.<br>
+                I study games development at Staffordshire University and run MonstorScripts, where I build and sell FiveM resources written in Lua.<br>
+                I also develop games and tools with Unreal Engine and C++.
             </p>
         </div>
     </section>
@@ -82,6 +316,42 @@
         <div class="container">
             <h2 class="text-center mb-5">Experience</h2>
             <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Systems Simulation Engineer</h3>
+                        <div class="date">August 2026 - Present</div>
+                        <p>Rheinmetall BAE Systems Land (RBSL)</p>
+                        <p>On-site internship in Telford, England</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Freelance FiveM Developer</h3>
+                        <div class="date">2021 - Present</div>
+                        <p>Developing custom scripts and systems for FiveM roleplay servers. Specializing in QBCore and ESX frameworks with complex gameplay mechanics.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Staffordshire University - Games Development</h3>
+                        <div class="date">2024 - Present</div>
+                        <p>Pursuing a degree in Games Development. Using Unity and Unreal Engine to enhance my skills in programming. Learning advanced game design and development techniques.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>College - Games Development</h3>
+                        <div class="date">2022 - 2024</div>
+                        <p>Studying Games Development and Coding Level 3. Learning 3D modeling, level design, texturing, and advanced programming concepts.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>High School - Computer Science</h3>
+                        <div class="date">2017 - 2022</div>
+                        <p>Studying Computer Science. Learning programming fundamentals, basic practices, and software development.</p>
+                    </div>
+                </div>
 
             </div>
         </div>
@@ -92,46 +362,23 @@
             <div class="social-media">
                 <h3>Contact Me</h3>
                 <div class="social-media-icons">
-                    <a class="link" href="https://github.com/Alivemonstor"><i class="fa-brands fa-github"></i></a>
-                    <a class="link" href="https://www.linkedin.com/in/jayden-mobley-ba892b225/"><i
+                    <a class="link" aria-label="GitHub" href="https://github.com/Alivemonstor"><i class="fa-brands fa-github"></i></a>
+                    <a class="link" aria-label="LinkedIn" href="https://www.linkedin.com/in/jayden-mobley-ba892b225/"><i
                             class="fa-brands fa-linkedin-in"></i></a>
-                    <a class="link" href="https://steamcommunity.com/id/Alivemonstor_/"><i
+                    <a class="link" aria-label="Steam" href="https://steamcommunity.com/id/Alivemonstor_/"><i
                             class="fa-brands fa-steam"></i></a>
-                    <a class="link" href="mailto:alivemonstor@alivemonstor.dev"><i class="fa-solid fa-envelope"></i></a>
+                    <a class="link" aria-label="Email Jayden" href="mailto:alivemonstor@alivemonstor.dev"><i class="fa-solid fa-envelope"></i></a>
                 </div>
             </div>
         </div>
-        <p>&copy; 2025 Alivemonstor</p>
+        <p>&copy; <span id="year">2026</span> Alivemonstor</p>
     </footer>
 
-    <div class="modal fade" id="projectmodal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-lg">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title" id="projectModalLabel">Project Details</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <div class="row">
-                        <div class="col-md-6">
-                            <img id="modalprojectimage" src="" class="img-fluid rounded" alt="Project Image">
-                        </div>
-                        <div class="col-md-6">
-                            <h4 id="modalprojecttitle"></h4>
-                            <p class="text-muted mb-3" id="modalprojecttype"></p>
-                            <div id="modalprojectdescription">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                    <div id="modalprojectlinks" class="d-flex gap-2">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    <dialog id="projectDialog" aria-labelledby="dialogTitle">
+        <form method="dialog"><button class="btn btn-secondary float-end">Close</button></form>
+        <h2 id="dialogTitle"></h2>
+        <img class="img-fluid rounded mb-3" alt="">
+        <div id="dialogBody"></div>
+    </dialog>
 </body>
-
 </html>

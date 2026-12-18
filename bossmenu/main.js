@@ -84,7 +84,6 @@ $(document).on('click', '#Logo', e => {
     $('#LaptopM').css('animation', 'slideDown 0.4s ease-out');
     setTimeout(function() {
         $('#LaptopM').css('display', 'none');
-        $.post(`https://al-weedshop/CloseLaptop`);
     }, 400)
 })
 
@@ -136,7 +135,6 @@ $(document).keydown(e => {
         setTimeout(function() {
             $('#MarketMain').css('display', 'none');
             $('#LaptopM').css('display', 'none');
-            $.post(`https://al-weedshop/CloseLaptop`);
         }, 400)
     }
 })
@@ -281,9 +279,6 @@ $(document).on('click', '#CheckoutCart', () => {
     if (cart.length === 0) return;
     
     cart.forEach(item => {
-        for (let i = 0; i < item.quantity; i++) {
-            $.post("https://al-weedshop/BuyItem", item.id);
-        }
         managementData.money += item.price * item.quantity;
     });
     
@@ -301,7 +296,6 @@ $(document).on('click', '.buy-btn', e => {
     button.find('span').text('Processing...');
     button.css('opacity', '0.7');
     
-    $.post("https://al-weedshop/BuyItem", itemKey);
     
     const item = allItems[itemKey];
     if (item) {
@@ -564,13 +558,6 @@ $(document).on('keypress', '#MoneyAmount', (e) => {
     if (e.which === 13) {
         processMoneyTransaction();
     }
-});
-
-$(document).on('click', '#OpenInventory', () => {
-    $('#ManagementModal').hide();
-    $('#MarketMain').hide();
-    
-    $.post("https://al-weedshop/OpenInventory");
 });
 
 $(document).ready(() => {
